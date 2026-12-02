@@ -1,47 +1,47 @@
 {
-  "status": "CHIUSO",
-  "open": false,
+  "status": "APERTO",
+  "open": true,
   "values": {
     "source": "ls-tc.de",
     "data": [
       {
         "symbol": "VUAA",
         "label": "S&P 500",
-        "price": 132.07,
-        "dailyChange": "+1.03",
-        "value": 132.07,
-        "v1": "+0.46%M",
-        "v2": "+3.29%Q",
-        "v3": "+4.88%H",
-        "v_led": "+4.88%H",
-        "v_alert": "+4.88%H",
-        "v_bot": "+0.46%M"
+        "price": 131.615,
+        "dailyChange": "-0.38",
+        "value": 131.615,
+        "v1": "+0.71%M",
+        "v2": "+2.25%Q",
+        "v3": "+6.92%H",
+        "v_led": "+6.92%H",
+        "v_alert": "+6.92%H",
+        "v_bot": "+0.71%M"
       },
       {
         "symbol": "VNGA80",
         "label": "LifeStrategy 80",
         "price": 44.3925,
-        "dailyChange": "+0.71",
+        "dailyChange": "+0.01",
         "value": 44.3925,
-        "v1": "+0.75%M",
-        "v2": "+1.47%Q",
-        "v3": "+2.43%H",
-        "v_led": "+2.43%H",
-        "v_alert": "+2.43%H",
-        "v_bot": "+0.75%M"
+        "v1": "+0.44%M",
+        "v2": "+0.78%Q",
+        "v3": "+3.48%H",
+        "v_led": "+3.48%H",
+        "v_alert": "+3.48%H",
+        "v_bot": "+0.44%M"
       },
       {
         "symbol": "GOLD",
         "label": "Physical Gold",
         "price": 131.645,
-        "dailyChange": "-0.27",
+        "dailyChange": "-0.00",
         "value": 131.645,
-        "v1": "-4.29%M",
-        "v2": "-12.24%Q",
-        "v3": "-13.84%H",
-        "v_led": "-13.84%H",
-        "v_alert": "-13.84%H",
-        "v_bot": "-4.29%M"
+        "v1": "-5.71%M",
+        "v2": "-13.68%Q",
+        "v3": "-11.87%H",
+        "v_led": "-11.87%H",
+        "v_alert": "-11.87%H",
+        "v_bot": "-5.71%M"
       },
       {
         "symbol": "XEON",
@@ -51,54 +51,54 @@
         "value": 150.931,
         "v1": "+0.17%M",
         "v2": "+0.56%Q",
-        "v3": "+1.11%H",
-        "v_led": "+1.11%H",
-        "v_alert": "+1.11%H",
+        "v3": "+1.08%H",
+        "v_led": "+1.08%H",
+        "v_alert": "+1.08%H",
         "v_bot": "+0.17%M"
       },
       {
         "symbol": "VWCE",
         "label": "FTSE All World",
-        "price": 169.71,
-        "dailyChange": "+1.06",
-        "value": 169.71,
-        "v1": "+0.68%M",
-        "v2": "+1.74%Q",
-        "v3": "+3.42%H",
-        "v_led": "+3.42%H",
-        "v_alert": "+3.42%H",
-        "v_bot": "+0.68%M"
+        "price": 168.97,
+        "dailyChange": "-0.48",
+        "value": 168.97,
+        "v1": "+0.59%M",
+        "v2": "+0.65%Q",
+        "v3": "+5.82%H",
+        "v_led": "+5.82%H",
+        "v_alert": "+5.82%H",
+        "v_bot": "+0.59%M"
       },
       {
         "symbol": "EXUS",
         "label": "MSCI World Ex-USA",
-        "price": 40.5125,
-        "dailyChange": "+0.85",
-        "value": 40.5125,
-        "v1": "+0.48%M",
-        "v2": "+1.15%Q",
-        "v3": "+4.87%H",
-        "v_led": "+4.87%H",
-        "v_alert": "+4.87%H",
-        "v_bot": "+0.48%M"
+        "price": 40.4325,
+        "dailyChange": "-0.24",
+        "value": 40.4325,
+        "v1": "+0.13%M",
+        "v2": "-0.14%Q",
+        "v3": "+7.25%H",
+        "v_led": "+7.25%H",
+        "v_alert": "+7.25%H",
+        "v_bot": "+0.13%M"
       },
       {
         "symbol": "EIMI",
         "label": "Emerging Markets",
-        "price": 45.8215,
-        "dailyChange": "+1.71",
-        "value": 45.8215,
-        "v1": "+2.26%M",
-        "v2": "-3.59%Q",
-        "v3": "-5.68%H",
-        "v_led": "-5.68%H",
-        "v_alert": "-5.68%H",
-        "v_bot": "+2.26%M"
+        "price": 45.12,
+        "dailyChange": "-1.53",
+        "value": 45.12,
+        "v1": "+0.89%M",
+        "v2": "-5.25%Q",
+        "v3": "-1.20%H",
+        "v_led": "-1.20%H",
+        "v_alert": "-1.20%H",
+        "v_bot": "+0.89%M"
       }
     ]
   },
   "last_updated": {
-    "iso": "2026-12-01T22:55:31.751477+01:00",
-    "readable": "22:55 01-12-2026"
+    "iso": "2026-12-02T07:10:42.887051+01:00",
+    "readable": "07:10 02-12-2026"
   }
 }
