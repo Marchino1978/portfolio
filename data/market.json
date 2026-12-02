@@ -1,21 +1,21 @@
 {
-  "status": "APERTO",
-  "open": true,
+  "status": "CHIUSO",
+  "open": false,
   "values": {
     "source": "ls-tc.de",
     "data": [
       {
         "symbol": "VUAA",
         "label": "S&P 500",
-        "price": 132.205,
-        "dailyChange": "+0.06",
-        "value": 132.205,
-        "v1": "+1.16%M",
-        "v2": "+2.71%Q",
-        "v3": "+7.40%H",
-        "v_led": "+7.40%H",
-        "v_alert": "+7.40%H",
-        "v_bot": "+1.16%M"
+        "price": 132.18,
+        "dailyChange": "+0.05",
+        "value": 132.18,
+        "v1": "+1.14%M",
+        "v2": "+2.69%Q",
+        "v3": "+7.38%H",
+        "v_led": "+7.38%H",
+        "v_alert": "+7.38%H",
+        "v_bot": "+1.14%M"
       },
       {
         "symbol": "VNGA80",
@@ -59,28 +59,28 @@
       {
         "symbol": "VWCE",
         "label": "FTSE All World",
-        "price": 170.07,
-        "dailyChange": "+0.16",
-        "value": 170.07,
-        "v1": "+1.24%M",
-        "v2": "+1.30%Q",
-        "v3": "+6.51%H",
-        "v_led": "+6.51%H",
-        "v_alert": "+6.51%H",
-        "v_bot": "+1.24%M"
+        "price": 170.04,
+        "dailyChange": "+0.15",
+        "value": 170.04,
+        "v1": "+1.23%M",
+        "v2": "+1.29%Q",
+        "v3": "+6.49%H",
+        "v_led": "+6.49%H",
+        "v_alert": "+6.49%H",
+        "v_bot": "+1.23%M"
       },
       {
         "symbol": "EXUS",
         "label": "MSCI World Ex-USA",
-        "price": 40.9325,
-        "dailyChange": "+0.99",
-        "value": 40.9325,
-        "v1": "+1.37%M",
-        "v2": "+1.09%Q",
-        "v3": "+8.57%H",
-        "v_led": "+8.57%H",
-        "v_alert": "+8.57%H",
-        "v_bot": "+1.37%M"
+        "price": 40.925,
+        "dailyChange": "+0.97",
+        "value": 40.925,
+        "v1": "+1.35%M",
+        "v2": "+1.07%Q",
+        "v3": "+8.55%H",
+        "v_led": "+8.55%H",
+        "v_alert": "+8.55%H",
+        "v_bot": "+1.35%M"
       },
       {
         "symbol": "EIMI",
@@ -98,7 +98,7 @@
     ]
   },
   "last_updated": {
-    "iso": "2026-12-02T22:40:42.884920+01:00",
-    "readable": "22:40 02-12-2026"
+    "iso": "2026-12-02T22:55:31.988317+01:00",
+    "readable": "22:55 02-12-2026"
   }
 }
