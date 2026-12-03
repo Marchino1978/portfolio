@@ -1,21 +1,21 @@
 {
-  "status": "APERTO",
-  "open": true,
+  "status": "CHIUSO",
+  "open": false,
   "values": {
     "source": "ls-tc.de",
     "data": [
       {
         "symbol": "VUAA",
         "label": "S&P 500",
-        "price": 132.7375,
-        "dailyChange": "+0.40",
-        "value": 132.7375,
-        "v1": "+1.29%M",
-        "v2": "+3.47%Q",
-        "v3": "+7.83%H",
-        "v_led": "+7.83%H",
-        "v_alert": "+7.83%H",
-        "v_bot": "+1.29%M"
+        "price": 132.6475,
+        "dailyChange": "+0.33",
+        "value": 132.6475,
+        "v1": "+1.22%M",
+        "v2": "+3.40%Q",
+        "v3": "+7.76%H",
+        "v_led": "+7.76%H",
+        "v_alert": "+7.76%H",
+        "v_bot": "+1.22%M"
       },
       {
         "symbol": "VNGA80",
@@ -59,28 +59,28 @@
       {
         "symbol": "VWCE",
         "label": "FTSE All World",
-        "price": 170.93,
-        "dailyChange": "+0.51",
-        "value": 170.93,
-        "v1": "+1.58%M",
-        "v2": "+1.66%Q",
-        "v3": "+7.05%H",
-        "v_led": "+7.05%H",
-        "v_alert": "+7.05%H",
-        "v_bot": "+1.58%M"
+        "price": 170.8,
+        "dailyChange": "+0.43",
+        "value": 170.8,
+        "v1": "+1.50%M",
+        "v2": "+1.58%Q",
+        "v3": "+6.97%H",
+        "v_led": "+6.97%H",
+        "v_alert": "+6.97%H",
+        "v_bot": "+1.50%M"
       },
       {
         "symbol": "EXUS",
         "label": "MSCI World Ex-USA",
-        "price": 41.0525,
-        "dailyChange": "+0.30",
-        "value": 41.0525,
-        "v1": "+1.79%M",
-        "v2": "+1.19%Q",
-        "v3": "+8.89%H",
-        "v_led": "+8.89%H",
-        "v_alert": "+8.89%H",
-        "v_bot": "+1.79%M"
+        "price": 41.0225,
+        "dailyChange": "+0.23",
+        "value": 41.0225,
+        "v1": "+1.72%M",
+        "v2": "+1.12%Q",
+        "v3": "+8.81%H",
+        "v_led": "+8.81%H",
+        "v_alert": "+8.81%H",
+        "v_bot": "+1.72%M"
       },
       {
         "symbol": "EIMI",
@@ -98,7 +98,7 @@
     ]
   },
   "last_updated": {
-    "iso": "2026-12-03T22:40:43.570999+01:00",
-    "readable": "22:40 03-12-2026"
+    "iso": "2026-12-03T22:55:31.028296+01:00",
+    "readable": "22:55 03-12-2026"
   }
 }
