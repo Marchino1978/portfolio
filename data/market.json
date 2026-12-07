@@ -1,20 +1,20 @@
 {
-  "status": "APERTO",
-  "open": true,
+  "status": "CHIUSO",
+  "open": false,
   "values": {
     "source": "ls-tc.de",
     "data": [
       {
         "symbol": "VUAA",
         "label": "S&P 500",
-        "price": 128.7,
+        "price": 128.705,
         "dailyChange": "-1.35",
-        "value": 128.7,
+        "value": 128.705,
         "v1": "+0.28%M",
         "v2": "+0.89%Q",
-        "v3": "+6.02%H",
-        "v_led": "+6.02%H",
-        "v_alert": "+6.02%H",
+        "v3": "+6.03%H",
+        "v_led": "+6.03%H",
+        "v_alert": "+6.03%H",
         "v_bot": "+0.28%M"
       },
       {
@@ -98,7 +98,7 @@
     ]
   },
   "last_updated": {
-    "iso": "2026-12-07T22:40:39.900422+01:00",
-    "readable": "22:40 07-12-2026"
+    "iso": "2026-12-07T22:55:31.494951+01:00",
+    "readable": "22:55 07-12-2026"
   }
 }
