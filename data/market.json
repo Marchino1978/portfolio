@@ -1,21 +1,21 @@
 {
-  "status": "APERTO",
-  "open": true,
+  "status": "CHIUSO",
+  "open": false,
   "values": {
     "source": "ls-tc.de",
     "data": [
       {
         "symbol": "VUAA",
         "label": "S&P 500",
-        "price": 129.1725,
-        "dailyChange": "+0.37",
-        "value": 129.1725,
-        "v1": "+0.65%M",
-        "v2": "+1.68%Q",
-        "v3": "+4.89%H",
-        "v_led": "+4.89%H",
-        "v_alert": "+4.89%H",
-        "v_bot": "+0.65%M"
+        "price": 129.185,
+        "dailyChange": "+0.38",
+        "value": 129.185,
+        "v1": "+0.66%M",
+        "v2": "+1.69%Q",
+        "v3": "+4.90%H",
+        "v_led": "+4.90%H",
+        "v_alert": "+4.90%H",
+        "v_bot": "+0.66%M"
       },
       {
         "symbol": "VNGA80",
@@ -59,15 +59,15 @@
       {
         "symbol": "VWCE",
         "label": "FTSE All World",
-        "price": 166.77,
-        "dailyChange": "+0.26",
-        "value": 166.77,
-        "v1": "+1.05%M",
-        "v2": "+0.30%Q",
-        "v3": "+3.25%H",
-        "v_led": "+3.25%H",
-        "v_alert": "+3.25%H",
-        "v_bot": "+1.05%M"
+        "price": 166.79,
+        "dailyChange": "+0.28",
+        "value": 166.79,
+        "v1": "+1.07%M",
+        "v2": "+0.31%Q",
+        "v3": "+3.26%H",
+        "v_led": "+3.26%H",
+        "v_alert": "+3.26%H",
+        "v_bot": "+1.07%M"
       },
       {
         "symbol": "EXUS",
@@ -98,7 +98,7 @@
     ]
   },
   "last_updated": {
-    "iso": "2026-12-08T22:40:40.208170+01:00",
-    "readable": "22:40 08-12-2026"
+    "iso": "2026-12-08T22:55:33.200843+01:00",
+    "readable": "22:55 08-12-2026"
   }
 }
