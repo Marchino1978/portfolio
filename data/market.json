@@ -1,47 +1,47 @@
 {
-  "status": "CHIUSO",
-  "open": false,
+  "status": "APERTO",
+  "open": true,
   "values": {
     "source": "ls-tc.de",
     "data": [
       {
         "symbol": "VUAA",
         "label": "S&P 500",
-        "price": 129.185,
-        "dailyChange": "+0.38",
-        "value": 129.185,
-        "v1": "+0.66%M",
-        "v2": "+1.69%Q",
-        "v3": "+4.90%H",
-        "v_led": "+4.90%H",
-        "v_alert": "+4.90%H",
-        "v_bot": "+0.66%M"
+        "price": 128.6425,
+        "dailyChange": "-0.41",
+        "value": 128.6425,
+        "v1": "-1.26%M",
+        "v2": "+1.65%Q",
+        "v3": "+3.74%H",
+        "v_led": "+3.74%H",
+        "v_alert": "+3.74%H",
+        "v_bot": "-1.26%M"
       },
       {
         "symbol": "VNGA80",
         "label": "LifeStrategy 80",
         "price": 43.8775,
-        "dailyChange": "+0.38",
+        "dailyChange": "-0.01",
         "value": 43.8775,
-        "v1": "+0.75%M",
-        "v2": "+0.36%Q",
-        "v3": "+2.54%H",
-        "v_led": "+2.54%H",
-        "v_alert": "+2.54%H",
-        "v_bot": "+0.75%M"
+        "v1": "-0.57%M",
+        "v2": "+1.08%Q",
+        "v3": "+2.23%H",
+        "v_led": "+2.23%H",
+        "v_alert": "+2.23%H",
+        "v_bot": "-0.57%M"
       },
       {
         "symbol": "GOLD",
         "label": "Physical Gold",
         "price": 137.13,
-        "dailyChange": "-0.47",
+        "dailyChange": "+0.00",
         "value": 137.13,
-        "v1": "-5.13%M",
-        "v2": "-8.46%Q",
-        "v3": "-4.56%H",
-        "v_led": "-4.56%H",
-        "v_alert": "-4.56%H",
-        "v_bot": "-5.13%M"
+        "v1": "-6.19%M",
+        "v2": "-7.04%Q",
+        "v3": "-4.75%H",
+        "v_led": "-4.75%H",
+        "v_alert": "-4.75%H",
+        "v_bot": "-6.19%M"
       },
       {
         "symbol": "XEON",
@@ -49,56 +49,56 @@
         "price": 151.021,
         "dailyChange": "+0.00",
         "value": 151.021,
-        "v1": "+0.22%M",
-        "v2": "+0.59%Q",
-        "v3": "+1.13%H",
-        "v_led": "+1.13%H",
-        "v_alert": "+1.13%H",
-        "v_bot": "+0.22%M"
+        "v1": "+0.20%M",
+        "v2": "+0.57%Q",
+        "v3": "+1.11%H",
+        "v_led": "+1.11%H",
+        "v_alert": "+1.11%H",
+        "v_bot": "+0.20%M"
       },
       {
         "symbol": "VWCE",
         "label": "FTSE All World",
-        "price": 166.79,
-        "dailyChange": "+0.28",
-        "value": 166.79,
-        "v1": "+1.07%M",
-        "v2": "+0.31%Q",
-        "v3": "+3.26%H",
-        "v_led": "+3.26%H",
-        "v_alert": "+3.26%H",
-        "v_bot": "+1.07%M"
+        "price": 166.08,
+        "dailyChange": "-0.41",
+        "value": 166.08,
+        "v1": "-1.07%M",
+        "v2": "+0.56%Q",
+        "v3": "+2.11%H",
+        "v_led": "+2.11%H",
+        "v_alert": "+2.11%H",
+        "v_bot": "-1.07%M"
       },
       {
         "symbol": "EXUS",
         "label": "MSCI World Ex-USA",
-        "price": 40.685,
-        "dailyChange": "+0.06",
-        "value": 40.685,
-        "v1": "+1.81%M",
-        "v2": "+1.66%Q",
-        "v3": "+5.81%H",
-        "v_led": "+5.81%H",
-        "v_alert": "+5.81%H",
-        "v_bot": "+1.81%M"
+        "price": 40.5525,
+        "dailyChange": "-0.34",
+        "value": 40.5525,
+        "v1": "-0.39%M",
+        "v2": "+1.99%Q",
+        "v3": "+4.44%H",
+        "v_led": "+4.44%H",
+        "v_alert": "+4.44%H",
+        "v_bot": "-0.39%M"
       },
       {
         "symbol": "EIMI",
         "label": "Emerging Markets",
-        "price": 44.2165,
-        "dailyChange": "+0.72",
-        "value": 44.2165,
-        "v1": "+1.30%M",
-        "v2": "-8.34%Q",
-        "v3": "-6.62%H",
-        "v_led": "-6.62%H",
-        "v_alert": "-6.62%H",
-        "v_bot": "+1.30%M"
+        "price": 44.012,
+        "dailyChange": "-0.47",
+        "value": 44.012,
+        "v1": "-1.32%M",
+        "v2": "-7.05%Q",
+        "v3": "-7.98%H",
+        "v_led": "-7.98%H",
+        "v_alert": "-7.98%H",
+        "v_bot": "-1.32%M"
       }
     ]
   },
   "last_updated": {
-    "iso": "2026-12-08T22:55:33.200843+01:00",
-    "readable": "22:55 08-12-2026"
+    "iso": "2026-12-09T07:10:41.011188+01:00",
+    "readable": "07:10 09-12-2026"
   }
 }
