@@ -27,7 +27,7 @@ Built for the <strong>Waveshare ESP32-C6 LCD 1.47"</strong>
 
 <div align="center">
 
-For more information, check the official <strong>Waveshare product page</strong>
+For more information, check the official <strong>Waveshare</strong> product page
 
 </div>
 
