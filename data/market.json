@@ -7,9 +7,9 @@
       {
         "symbol": "VUAA",
         "label": "S&P 500",
-        "price": 125.2725,
-        "dailyChange": "+0.89",
-        "value": 125.2725,
+        "price": 125.265,
+        "dailyChange": "+0.88",
+        "value": 125.265,
         "v1": "-4.14%M",
         "v2": "-2.62%Q",
         "v3": "-0.59%H",
@@ -46,9 +46,9 @@
       {
         "symbol": "XEON",
         "label": "XEON",
-        "price": 151.1465,
+        "price": 151.1525,
         "dailyChange": "+0.03",
-        "value": 151.1465,
+        "value": 151.1525,
         "v1": "+0.23%M",
         "v2": "+0.62%Q",
         "v3": "+1.15%H",
@@ -59,46 +59,46 @@
       {
         "symbol": "VWCE",
         "label": "FTSE All World",
-        "price": 161.72,
-        "dailyChange": "+0.75",
-        "value": 161.72,
-        "v1": "-3.82%M",
-        "v2": "-3.63%Q",
-        "v3": "-2.13%H",
-        "v_led": "-2.13%H",
-        "v_alert": "-2.13%H",
-        "v_bot": "-3.82%M"
+        "price": 161.75,
+        "dailyChange": "+0.77",
+        "value": 161.75,
+        "v1": "-3.80%M",
+        "v2": "-3.62%Q",
+        "v3": "-2.11%H",
+        "v_led": "-2.11%H",
+        "v_alert": "-2.11%H",
+        "v_bot": "-3.80%M"
       },
       {
         "symbol": "EXUS",
         "label": "MSCI World Ex-USA",
-        "price": 39.0525,
-        "dailyChange": "+0.19",
-        "value": 39.0525,
-        "v1": "-4.10%M",
-        "v2": "-2.90%Q",
-        "v3": "-0.60%H",
-        "v_led": "-0.60%H",
-        "v_alert": "-0.60%H",
-        "v_bot": "-4.10%M"
+        "price": 39.0475,
+        "dailyChange": "+0.17",
+        "value": 39.0475,
+        "v1": "-4.11%M",
+        "v2": "-2.92%Q",
+        "v3": "-0.62%H",
+        "v_led": "-0.62%H",
+        "v_alert": "-0.62%H",
+        "v_bot": "-4.11%M"
       },
       {
         "symbol": "EIMI",
         "label": "Emerging Markets",
-        "price": 43.2115,
-        "dailyChange": "+1.46",
-        "value": 43.2115,
-        "v1": "-1.48%M",
-        "v2": "-9.67%Q",
-        "v3": "-13.25%H",
-        "v_led": "-13.25%H",
-        "v_alert": "-13.25%H",
-        "v_bot": "-1.48%M"
+        "price": 43.2385,
+        "dailyChange": "+1.52",
+        "value": 43.2385,
+        "v1": "-1.42%M",
+        "v2": "-9.62%Q",
+        "v3": "-13.19%H",
+        "v_led": "-13.19%H",
+        "v_alert": "-13.19%H",
+        "v_bot": "-1.42%M"
       }
     ]
   },
   "last_updated": {
-    "iso": "2026-12-16T16:40:44.392129+01:00",
-    "readable": "16:40 16-12-2026"
+    "iso": "2026-12-16T16:55:32.167876+01:00",
+    "readable": "16:55 16-12-2026"
   }
 }
