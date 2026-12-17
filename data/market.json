@@ -1,15 +1,15 @@
 {
-  "status": "APERTO",
-  "open": true,
+  "status": "CHIUSO",
+  "open": false,
   "values": {
     "source": "ls-tc.de",
     "data": [
       {
         "symbol": "VUAA",
         "label": "S&P 500",
-        "price": 129.855,
+        "price": 129.8575,
         "dailyChange": "+2.39",
-        "value": 129.855,
+        "value": 129.8575,
         "v1": "+0.40%M",
         "v2": "+0.67%Q",
         "v3": "+3.05%H",
@@ -72,15 +72,15 @@
       {
         "symbol": "EXUS",
         "label": "MSCI World Ex-USA",
-        "price": 39.7825,
+        "price": 39.785,
         "dailyChange": "+1.05",
-        "value": 39.7825,
-        "v1": "-1.19%M",
-        "v2": "-0.37%Q",
-        "v3": "+1.25%H",
-        "v_led": "+1.25%H",
-        "v_alert": "+1.25%H",
-        "v_bot": "-1.19%M"
+        "value": 39.785,
+        "v1": "-1.18%M",
+        "v2": "-0.36%Q",
+        "v3": "+1.26%H",
+        "v_led": "+1.26%H",
+        "v_alert": "+1.26%H",
+        "v_bot": "-1.18%M"
       },
       {
         "symbol": "EIMI",
@@ -98,7 +98,7 @@
     ]
   },
   "last_updated": {
-    "iso": "2026-12-17T22:40:42.133707+01:00",
-    "readable": "22:40 17-12-2026"
+    "iso": "2026-12-17T22:55:30.846123+01:00",
+    "readable": "22:55 17-12-2026"
   }
 }
