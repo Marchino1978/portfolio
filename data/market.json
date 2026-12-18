@@ -7,28 +7,28 @@
       {
         "symbol": "VUAA",
         "label": "S&P 500",
-        "price": 130.0425,
-        "dailyChange": "+0.15",
-        "value": 130.0425,
-        "v1": "+0.64%M",
-        "v2": "+0.82%Q",
-        "v3": "+3.20%H",
-        "v_led": "+3.20%H",
-        "v_alert": "+3.20%H",
-        "v_bot": "+0.64%M"
+        "price": 129.95,
+        "dailyChange": "+0.08",
+        "value": 129.95,
+        "v1": "+0.56%M",
+        "v2": "+0.74%Q",
+        "v3": "+3.13%H",
+        "v_led": "+3.13%H",
+        "v_alert": "+3.13%H",
+        "v_bot": "+0.56%M"
       },
       {
         "symbol": "VNGA80",
         "label": "LifeStrategy 80",
-        "price": 43.87,
-        "dailyChange": "+0.05",
-        "value": 43.87,
-        "v1": "+0.50%M",
-        "v2": "+0.23%Q",
-        "v3": "+0.43%H",
-        "v_led": "+0.43%H",
-        "v_alert": "+0.43%H",
-        "v_bot": "+0.50%M"
+        "price": 43.85,
+        "dailyChange": "+0.00",
+        "value": 43.85,
+        "v1": "+0.46%M",
+        "v2": "+0.18%Q",
+        "v3": "+0.39%H",
+        "v_led": "+0.39%H",
+        "v_alert": "+0.39%H",
+        "v_bot": "+0.46%M"
       },
       {
         "symbol": "GOLD",
@@ -46,9 +46,9 @@
       {
         "symbol": "XEON",
         "label": "XEON",
-        "price": 151.149,
-        "dailyChange": "-0.01",
-        "value": 151.149,
+        "price": 151.1545,
+        "dailyChange": "-0.00",
+        "value": 151.1545,
         "v1": "+0.22%M",
         "v2": "+0.61%Q",
         "v3": "+1.15%H",
@@ -59,46 +59,46 @@
       {
         "symbol": "VWCE",
         "label": "FTSE All World",
-        "price": 166.81,
-        "dailyChange": "+0.03",
-        "value": 166.81,
-        "v1": "+0.78%M",
-        "v2": "-0.28%Q",
-        "v3": "+0.95%H",
-        "v_led": "+0.95%H",
-        "v_alert": "+0.95%H",
-        "v_bot": "+0.78%M"
+        "price": 166.69,
+        "dailyChange": "-0.04",
+        "value": 166.69,
+        "v1": "+0.71%M",
+        "v2": "-0.35%Q",
+        "v3": "+0.88%H",
+        "v_led": "+0.88%H",
+        "v_alert": "+0.88%H",
+        "v_bot": "+0.71%M"
       },
       {
         "symbol": "EXUS",
         "label": "MSCI World Ex-USA",
-        "price": 39.87,
-        "dailyChange": "+0.23",
-        "value": 39.87,
-        "v1": "+0.15%M",
-        "v2": "-0.15%Q",
-        "v3": "+1.48%H",
-        "v_led": "+1.48%H",
-        "v_alert": "+1.48%H",
-        "v_bot": "+0.15%M"
+        "price": 39.845,
+        "dailyChange": "+0.16",
+        "value": 39.845,
+        "v1": "+0.09%M",
+        "v2": "-0.21%Q",
+        "v3": "+1.41%H",
+        "v_led": "+1.41%H",
+        "v_alert": "+1.41%H",
+        "v_bot": "+0.09%M"
       },
       {
         "symbol": "EIMI",
         "label": "Emerging Markets",
-        "price": 44.212,
-        "dailyChange": "-1.40",
-        "value": 44.212,
-        "v1": "+2.08%M",
-        "v2": "-7.62%Q",
-        "v3": "-11.24%H",
-        "v_led": "-11.24%H",
-        "v_alert": "-11.24%H",
-        "v_bot": "+2.08%M"
+        "price": 44.178,
+        "dailyChange": "-1.48",
+        "value": 44.178,
+        "v1": "+2.00%M",
+        "v2": "-7.69%Q",
+        "v3": "-11.31%H",
+        "v_led": "-11.31%H",
+        "v_alert": "-11.31%H",
+        "v_bot": "+2.00%M"
       }
     ]
   },
   "last_updated": {
-    "iso": "2026-12-18T14:10:41.542487+01:00",
-    "readable": "14:10 18-12-2026"
+    "iso": "2026-12-18T14:25:35.515499+01:00",
+    "readable": "14:25 18-12-2026"
   }
 }
