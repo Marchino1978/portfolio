@@ -7,40 +7,40 @@
       {
         "symbol": "VUAA",
         "label": "S&P 500",
-        "price": 134.925,
-        "dailyChange": "+0.05",
-        "value": 134.925,
-        "v1": "+4.40%M",
+        "price": 134.92,
+        "dailyChange": "+0.04",
+        "value": 134.92,
+        "v1": "+4.39%M",
         "v2": "+3.05%Q",
-        "v3": "+6.89%H",
-        "v_led": "+6.89%H",
-        "v_alert": "+6.89%H",
-        "v_bot": "+4.40%M"
+        "v3": "+6.88%H",
+        "v_led": "+6.88%H",
+        "v_alert": "+6.88%H",
+        "v_bot": "+4.39%M"
       },
       {
         "symbol": "VNGA80",
         "label": "LifeStrategy 80",
-        "price": 44.94,
-        "dailyChange": "-0.09",
-        "value": 44.94,
-        "v1": "+3.07%M",
-        "v2": "+1.61%Q",
-        "v3": "+3.74%H",
-        "v_led": "+3.74%H",
-        "v_alert": "+3.74%H",
-        "v_bot": "+3.07%M"
+        "price": 44.945,
+        "dailyChange": "-0.08",
+        "value": 44.945,
+        "v1": "+3.08%M",
+        "v2": "+1.62%Q",
+        "v3": "+3.75%H",
+        "v_led": "+3.75%H",
+        "v_alert": "+3.75%H",
+        "v_bot": "+3.08%M"
       },
       {
         "symbol": "GOLD",
         "label": "Physical Gold",
-        "price": 132.075,
-        "dailyChange": "-0.96",
-        "value": 132.075,
+        "price": 132.07,
+        "dailyChange": "-0.97",
+        "value": 132.07,
         "v1": "-0.41%M",
-        "v2": "-9.13%Q",
-        "v3": "-7.61%H",
-        "v_led": "-7.61%H",
-        "v_alert": "-7.61%H",
+        "v2": "-9.14%Q",
+        "v3": "-7.62%H",
+        "v_led": "-7.62%H",
+        "v_alert": "-7.62%H",
         "v_bot": "-0.41%M"
       },
       {
@@ -85,20 +85,20 @@
       {
         "symbol": "EIMI",
         "label": "Emerging Markets",
-        "price": 44.6105,
-        "dailyChange": "+0.32",
-        "value": 44.6105,
-        "v1": "+2.34%M",
-        "v2": "-7.75%Q",
+        "price": 44.6075,
+        "dailyChange": "+0.31",
+        "value": 44.6075,
+        "v1": "+2.33%M",
+        "v2": "-7.76%Q",
         "v3": "-5.35%H",
         "v_led": "-5.35%H",
         "v_alert": "-5.35%H",
-        "v_bot": "+2.34%M"
+        "v_bot": "+2.33%M"
       }
     ]
   },
   "last_updated": {
-    "iso": "2026-12-29T21:25:31.983645+01:00",
-    "readable": "21:25 29-12-2026"
+    "iso": "2026-12-29T21:40:43.355666+01:00",
+    "readable": "21:40 29-12-2026"
   }
 }
